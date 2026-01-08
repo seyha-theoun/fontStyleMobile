@@ -1,0 +1,58 @@
+name: fontsapp
+description: A Flutter project with Khmer and English fonts.
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    # Khmer Fonts (5)
+    - family: Kantumruy
+      fonts:
+        - asset: assets/fonts/KantumruyPro-Regular.ttf
+
+    - family: Battambang
+      fonts:
+        - asset: assets/fonts/Battambang-Regular.ttf
+
+    - family: Chenla
+      fonts:
+        - asset: assets/fonts/Chenla-Regular.ttf
+
+    - family: Moul
+      fonts:
+        - asset: assets/fonts/Moul-Regular.ttf
+
+    - family: Moulpali
+      fonts:
+        - asset: assets/fonts/Moulpali-Regular.ttf
+
+    # English Fonts (5)
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat-Regular.ttf
+
+    - family: OpenSans
+      fonts:
+        - asset: assets/fonts/OpenSans-Regular.ttf
+
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto-Regular.ttf
